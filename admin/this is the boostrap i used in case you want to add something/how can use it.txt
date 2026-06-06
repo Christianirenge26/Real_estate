@@ -1,0 +1,3 @@
+christian 
+put this file outsile file and run 
+it will help you get bootsrap components then you just add them in your project and then script them.
